@@ -1,0 +1,92 @@
+sample: mturk
+label: Human mTurk Workers
+description: >
+  Human subject pool recruited through Amazon Mechanical Turk, November 2019.
+  Respondents who failed the Lebron-James attention check (Lebronpresident == 1)
+  are present in the parquet but excluded from all paper analyses via the
+  subset "Lebronpresident == 0".
+description_status: paper_variables
+variables:
+
+  y:
+    description: Focal-department budget allocation (dollars out of $300,000).
+    label: Focal allocation
+    status: documented
+
+  priority:
+    description: Priority-based-budgeting treatment indicator.
+    label: Priority treatment
+    status: documented
+
+  perform:
+    description: Performance-based-budgeting treatment indicator.
+    label: Performance treatment
+    status: documented
+
+  Focal:
+    description: Which department was the respondent's focal allocation target
+      (AM / IT / HR).
+    label: Focal department
+    status: documented
+
+  Female:
+    description: Gender indicator constructed from sex == "Female".
+    label: Female
+    status: documented
+
+  age:
+    description: Age bucket factor (reference "18-24"; levels 18-24, 25-34, 35-44,
+      45-54, 55-64, 65+).
+    label: Age group
+    status: documented
+
+  education:
+    description: Highest education factor (reference "High school"; levels High
+      school, Some college, Bachelor's, Master's, Doctorate).
+    label: Education
+    status: documented
+
+  primaryjob:
+    description: Indicator for whether the respondent's primary job is related to
+      government work or budgeting.
+    label: Primary job is budget-related
+    status: documented
+
+  tenure:
+    description: Years of professional experience in the respondent's current role.
+    label: Tenure (years)
+    status: documented
+
+  Lebronpresident:
+    description: Attention-check failure indicator (1 if respondent answered that
+      LeBron James is president of the United States). All paper analyses exclude
+      respondents with Lebronpresident == 1.
+    label: Attention-check failure
+    status: documented
+
+  post_performance:
+    description: Post-survey: respondent's perception that the focal department's
+      pitch highlighted performance indicators. Validation outcome for the
+      Performance treatment.
+    label: Perceived performance-indicator treatment
+    status: documented
+
+  qualityofperfindicator:
+    description: Respondent-rated quality of the performance indicators shown in
+      the focal department's pitch. Validation outcome for the Performance
+      treatment.
+    label: Performance-indicator quality rating
+    status: documented
+
+  post_priority:
+    description: Post-survey: respondent's perception that the focal department's
+      pitch linked allocations to city priorities. Validation outcome for the
+      Priority treatment.
+    label: Perceived priority-linkage treatment
+    status: documented
+
+  qualityofpriorityindicator:
+    description: Respondent-rated quality of the priority linkage in the focal
+      department's pitch. Validation outcome for the Priority treatment.
+    label: Priority-linkage quality rating
+    status: documented

@@ -1,0 +1,85 @@
+sample: practitioners
+label: Human Practitioners (NC local-government budget officers)
+description: >
+  Human subject pool recruited at a statewide professional association
+  meeting of local-government budget practitioners, 2019.
+description_status: paper_variables
+variables:
+
+  y:
+    description: Round-1 focal-department budget allocation (dollars out of $300,000).
+    label: Round-1 focal allocation
+    status: documented
+
+  y_2:
+    description: Round-2 focal-department budget allocation, same units as y.
+    label: Round-2 focal allocation
+    status: documented
+
+  ydiff:
+    description: y_2 minus y — change in focal allocation between rounds.
+    label: Round-over-round change
+    status: documented
+
+  priority:
+    description: Priority-based-budgeting treatment indicator (1 if focal department's
+      narrative linked allocations to strategic priorities, 0 otherwise).
+    label: Priority treatment
+    status: documented
+
+  perform:
+    description: Performance-based-budgeting treatment indicator (1 if focal
+      department's narrative included performance indicators, 0 otherwise).
+    label: Performance treatment
+    status: documented
+
+  Focal:
+    description: Which department was secretly assigned as the respondent's focal
+      allocation target (AM / IT / HR).
+    label: Focal department
+    status: documented
+
+  Female:
+    description: Respondent gender indicator derived from Q9 (1 if Q9 == 2, else 0).
+    label: Female
+    status: documented
+
+  masters:
+    description: Respondent holds a master's degree or higher (Q8 >= 6).
+    label: Masters+ degree
+    status: documented
+
+  city:
+    description: Respondent works for a city (as opposed to a county or other unit).
+    label: City government
+    status: documented
+
+  deptOther:
+    description: Respondent's home department is not a budget office and not a
+      traditional administrative department.
+    label: Other department
+    status: documented
+
+  deptBudget:
+    description: Respondent works in a dedicated budget office.
+    label: Budget department
+    status: documented
+
+  performQ:
+    description: Respondent-reported quality rating of the focal performance-indicator
+      treatment materials. Used as an instrument-validation outcome.
+    label: Performance-indicator quality rating
+    status: documented
+
+  align:
+    description: Respondent-reported narrative alignment with the city's stated
+      strategic priorities. Used as an instrument-validation outcome for the
+      priority treatment.
+    label: Priority-narrative alignment rating
+    status: documented
+
+  correct:
+    description: Binary check that the respondent correctly identified the focal
+      department in the post-survey quiz.
+    label: Correct focal-department recall
+    status: documented

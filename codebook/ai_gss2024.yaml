@@ -1,0 +1,91 @@
+sample: ai_gss2024
+label: AI GSS2024 Synthetic Respondents
+description: >
+  LLM-generated synthetic respondents (gpt-5, temperature 0) whose personas
+  were constructed from 2024 General Social Survey respondents' answers. This
+  codebook is intended to be exhaustive. The auto-generated skeleton populated
+  by build/generate_codebooks.py will fill dtype/summary fields; edit each
+  description as needed.
+description_status: exhaustive
+variables:
+
+  y:
+    description: Focal-department budget allocation (dollars out of $300,000) the
+      LLM persona chose to give the focal department.
+    label: Focal allocation
+    status: documented
+
+  priority:
+    description: Priority-based-budgeting treatment indicator.
+    label: Priority treatment
+    status: documented
+
+  perform:
+    description: Performance-based-budgeting treatment indicator.
+    label: Performance treatment
+    status: documented
+
+  Focal:
+    description: Which department was the persona's focal allocation target
+      (AM / IT / HR).
+    label: Focal department
+    status: documented
+
+  Female:
+    description: Gender indicator from the underlying GSS persona (sex == "female").
+    label: Female
+    status: documented
+
+  age_35_44:
+    description: Age-group dummy (reference group is age 18-34).
+    label: Age 35-44
+    status: documented
+
+  age_45_54:
+    description: Age-group dummy (reference age 18-34).
+    label: Age 45-54
+    status: documented
+
+  age_55_64:
+    description: Age-group dummy (reference age 18-34).
+    label: Age 55-64
+    status: documented
+
+  age_65plus:
+    description: Age-group dummy (reference age 18-34).
+    label: Age 65+
+    status: documented
+
+  educ_hs:
+    description: Education dummy — high-school diploma (reference group is
+      less-than-high-school).
+    label: HS graduate
+    status: documented
+
+  educ_some_college:
+    description: Education dummy — some college, no bachelor's (reference < HS).
+    label: Some college
+    status: documented
+
+  educ_ba:
+    description: Education dummy — bachelor's degree (reference < HS).
+    label: Bachelor's
+    status: documented
+
+  educ_grad:
+    description: Education dummy — graduate degree (reference < HS).
+    label: Graduate degree
+    status: documented
+
+  rating_perform:
+    description: Persona's post-pitch rating of the focal department's use of
+      performance indicators. Validation outcome for the Performance treatment.
+    label: Performance-indicator rating
+    status: documented
+
+  rating_prior:
+    description: Persona's post-pitch rating of how well the focal department's
+      narrative linked allocations to stated priorities. Validation outcome for
+      the Priority treatment.
+    label: Priority-linkage rating
+    status: documented
